@@ -60,7 +60,7 @@ or
 <div katana-click="katana.templateAPI.load" url="some_html_location" jsUrls="list of js file urls to add on open"></div>
 ```
 
-### Opening subApp or "Page within a tab
+### Opening subApp or "Page" within a tab
 Creates a page within a tab.
 #### Example:
 ##### Javascript
@@ -73,7 +73,7 @@ or
 <div katana-click="katana.templateAPI.subAppLoad" url="some_html_location"></div>
 ```
 
-### Post
+### post( url, csrf, toSend, callBack )
 Makes a ajax Post to the server and handles csrf each defined variable is optional and if html is set up correctly will be handled automaticly.
 #### Example:
 ##### Javascript
@@ -88,7 +88,7 @@ or
 	<div class="csrf-container">{% csrf_token %}</div>
 </div>
 ```
-### Trigger
+### trigger( url, callback )
 Calls a method on the server.
 #### Example:
 ##### Javascript
@@ -99,4 +99,18 @@ or
 ##### HTML
 ```html
 <div katana-click="katana.templateAPI.trigger" trigger-url="some_url_to_hit">
+```
+## Popup controls
+
+### generatePopup( title, data )
+This method creates and opens a new popup it takes two arguments title, and data. Title is a string title of the popup, and data is html to be added inside the popup.
+#### Example:
+```javascript
+katana.generatePopup( title, data );
+```
+### closePopup( popup )
+this popup closes a given popup, if popup is not given it will close the active popup.
+#### Example:
+```javascript
+katana.closePopup( popup );
 ```
