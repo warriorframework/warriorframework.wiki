@@ -1,3 +1,4 @@
+
 Katana documentation:
 =====================
 
@@ -9,6 +10,27 @@ Returns back the active tab's body as an jquery object
 ```javascript
 katana.$activetab;
 ```
+## HTML template Inserts
+
+### csrf-container
+If you include a csrf-container with a csrf_token for django, django and katana api will automaticly handle your csrf.
+#### Example:
+```html
+<div class="csrf-container">{% csrf_token %}</div>
+```
+### tool-bar
+If you include a tool-bar class div in youre html it will be moved outside page-content-inner under page-content automaticly.
+#### Example:
+```html
+<div class="tool-bar"></div>
+```
+### limited-styles-true
+If you include a limited-styles-true class div in youre html your app/page will load with minimal styling.
+#### Example:
+```html
+<div class="limited-styles-true"></div>
+```
+
 ## Client Server Communication "katana.templateAPI Object"
 
 ### Opening App or "Tab"
@@ -16,7 +38,7 @@ Returns back the active tab's body as an jquery object
 #### Example:
 ##### Javascript
 ```javascript
-katana.templateAPI.load( url "some url that returns html", jsUrls "as string seperated by ","" );
+katana.templateAPI.load( url "some url that returns html", jsUrls "as string seperated by ","", limitedStyles );
 ```
 or
 ##### HTML
@@ -29,7 +51,7 @@ Creates a page within a tab.
 #### Example:
 ##### Javascript
 ```javascript
-katana.templateAPI.subAppLoad( url "some url that returns html" );
+katana.templateAPI.subAppLoad( url "some url that returns html", limitedStyles );
 ```
 or
 ##### HTML
@@ -48,8 +70,8 @@ or
 ##### HTML
 ```html
 <div katana-click="katana.templateAPI.post" post-url="some_url_to_post_to">
-  <input type="text" name="some_name" value="some_value" placeholder="will be serilized automaticly">
-  <div class="csrf-container">{% csrf_token %}</div>
+	<input type="text" name="some_name" value="some_value" placeholder="will be serilized automaticly">
+	<div class="csrf-container">{% csrf_token %}</div>
 </div>
 ```
 ### Trigger
