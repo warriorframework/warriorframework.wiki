@@ -1,6 +1,6 @@
 
-Katana documentation:
-=====================
+Warrior UI Documentation:
+=========================
 
 ## Refrences
 
