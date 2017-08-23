@@ -1,6 +1,6 @@
 
-Warrior UI documentation:
-=========================
+Katana documentation:
+=====================
 
 ## Refrences
 
@@ -9,6 +9,20 @@ Returns back the active tab's body as an jquery object
 #### Example:
 ```javascript
 katana.$activetab;
+```
+## Method Calling / Event Handling
+
+### katana-click
+"katana-click" handles all click events, all you need to do is provide the attribute "katana-click" and a method name. katana click calls the method and returns to the method the attached div element as the "this" argument
+#### Example:
+```html
+<div katana-click="katana.templateAPI.load"></div>
+```
+### auto-init
+"auto-init" will call a method by name when a tab or page is opened. "auto-init" returns the element attached to it as the "this" argument to the method called.
+#### Example:
+```html
+<div auto-init="settings.emailSettings"></div>
 ```
 ## HTML template Inserts
 
