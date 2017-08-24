@@ -1,6 +1,6 @@
 
 Warrior UI Documentation:
-=========================
+========================
 
 ## Refrences
 
@@ -100,17 +100,23 @@ or
 ```html
 <div katana-click="katana.templateAPI.trigger" trigger-url="some_url_to_hit">
 ```
-## Popup controls
+## Popup controls "katana.popupController object"
 
-### generatePopup( title, data )
+### open( data, title, callBack )
 This method creates and opens a new popup it takes two arguments title, and data. Title is a string title of the popup, and data is html to be added inside the popup.
 #### Example:
 ```javascript
-katana.generatePopup( title, data );
+katana.popupController.open( data, title, callBack );
 ```
 ### closePopup( popup )
-this popup closes a given popup, if popup is not given it will close the active popup.
+This method closes a given popup, if popup is not given it will close the active popup.
 #### Example:
 ```javascript
-katana.closePopup( popup );
+katana.popupController.closePopup( popup );
+```
+### openWindow( popup )
+This method opens a minimized popup.
+#### Example:
+```javascript
+katana.popupController.openWindow( popup );
 ```
