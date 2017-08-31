@@ -24,6 +24,12 @@ katana.$activeTab;
 ```html
 <div auto-init="settings.emailSettings"></div>
 ```
+### refreshAutoInit
+calls all auto-init methods in a given div container
+#### Example:
+```javascript
+katana.refreshAutoInit( divContainer )
+```
 ## HTML template Inserts
 
 ### csrf-container
