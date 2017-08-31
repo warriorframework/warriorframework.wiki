@@ -18,6 +18,12 @@ katana.$activeTab;
 ```html
 <div katana-click="katana.templateAPI.load"></div>
 ```
+### katana-change
+"katana-change" handles all input feild keyup events, all you need to do is provide the attribute "katana-change" and a method name. katana change calls the method and returns to the method the attached div element as the "this" argument
+#### Example:
+```html
+<input type="text" katana-change="katana.templateAPI.load">
+```
 ### auto-init
 "auto-init" will call a method by name when a tab or page is opened. "auto-init" returns the element attached to it as the "this" argument to the method called.
 #### Example:
@@ -29,6 +35,22 @@ calls all auto-init methods in a given div container
 #### Example:
 ```javascript
 katana.refreshAutoInit( divContainer )
+```
+### tabAdded
+an event you can listen to that gets triggered after a tab is added. it can be used on katana.$view
+#### Example:
+```javascript
+katana.$view.on('tabAdded', function(){
+  var newTab = katana.$activeTab;
+});
+```
+### subAppAdded
+an event you can listen to that gets triggered after a page withen a tab is added. it can be used on katana.$view
+#### Example:
+```javascript
+katana.$view.on('subAppAdded', function(){
+  var newTab = katana.$activeTab;
+});
 ```
 ## HTML template Inserts
 
