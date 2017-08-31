@@ -8,7 +8,7 @@ Warrior UI Documentation:
 Returns back the active tab's body as an jquery object
 #### Example:
 ```javascript
-katana.$activetab;
+katana.$activeTab;
 ```
 ## Method Calling / Event Handling
 
@@ -52,7 +52,7 @@ Returns back the active tab's body as an jquery object
 #### Example:
 ##### Javascript
 ```javascript
-katana.templateAPI.load( url "some url that returns html", jsUrls "as string seperated by ","", limitedStyles );
+katana.templateAPI.load( url "some url that returns html", jsUrls "as string seperated by a comma" , limitedStyles, tabTitle );
 ```
 or
 ##### HTML
