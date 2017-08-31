@@ -80,7 +80,7 @@ Returns back the active tab's body as an jquery object
 #### Example:
 ##### Javascript
 ```javascript
-katana.templateAPI.load( url "some url that returns html", jsUrls "as string seperated by a comma" , limitedStyles, tabTitle );
+katana.templateAPI.load( url, jsUrls "as string seperated by a comma" , limitedStyles, tabTitle, callBack "returns container to the function" );
 ```
 or
 ##### HTML
@@ -93,7 +93,7 @@ Creates a page within a tab.
 #### Example:
 ##### Javascript
 ```javascript
-katana.templateAPI.subAppLoad( url "some url that returns html", limitedStyles );
+katana.templateAPI.subAppLoad( url, limitedStyles, callBack "returns container to the function" );
 ```
 or
 ##### HTML
