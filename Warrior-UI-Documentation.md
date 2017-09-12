@@ -72,6 +72,30 @@ If you include a limited-styles-true class div in youre html your app/page will 
 ```html
 <div class="limited-styles-true"></div>
 ```
+### Translator
+include the code in the example to include a translator file, this file would be used to include tool-tips, and a readable name for input feilds. The JSON Structure is also in the example. place the json file you create directly under your static folder such as "appName/static/appName/translation.json". For this to work your html input feilds must have a key attribute.
+#### Example:
+##### HTML
+```html
+<div class="translator" url="{% load staticfiles %} {% static 'appName/translations.json'  %}"></div>
+```
+##### JSON File
+```javascript
+{
+  "data": [
+    {
+      "key": "key value",
+      "toolTip": "info",
+      "translateTo": "label name( readablename )"
+    },
+    {
+      "key": "key value",
+      "toolTip": "info",
+      "translateTo": "label name( readablename )"
+    }
+  ]
+}
+```
 
 ## Client Server Communication "katana.templateAPI Object"
 
