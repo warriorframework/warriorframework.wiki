@@ -79,6 +79,16 @@ If you include a limited-styles-true class div in youre html your app/page will 
 ```html
 <div class="limited-styles-true"></div>
 ```
+### tab-template
+If you include a tab-template class div in youre html your app/page will have the text inside the div as the tab name. If you include the only class on this tab you will make it so if someone trys to open a tab with the same name while one instance is open, it will only redirect them to the currently open instance if it.
+#### Example:
+```html
+  <div class="tab-template">GeneralSettings</div>
+```
+or
+```html
+  <div class="tab-template only">someTabName only to be in one tab</div>
+```
 ### Translator
 include the code in the example to include a translator file, this file would be used to include tool-tips, and a readable name for input feilds. The JSON Structure is also in the example. place the json file you create directly under your static folder such as "appName/static/appName/translation.json". For this to work your html input feilds must have a key attribute. This tool can also be used to add specification if a field is required.
 #### Example:
