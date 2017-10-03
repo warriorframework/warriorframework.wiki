@@ -80,7 +80,7 @@ If you include a limited-styles-true class div in youre html your app/page will 
 <div class="limited-styles-true"></div>
 ```
 ### tab-template
-If you include a tab-template class div in youre html your app/page will have the text inside the div as the tab name. If you include the only class on this tab you will make it so if someone trys to open a tab with the same name while one instance is open, it will only redirect them to the currently open instance if it.
+If you include a tab-template class div in youre html your app/page will have the text inside the div as the tab name. If you include the only class on this tab you will make it so if someone trys to open a tab with the same name while one instance is open, it will only redirect them to the currently open instance if it. (as of now special char's such as '/' or '.' cannot be part of the name or it will not work correctly must be compatible with jquery selector).
 #### Example:
 ```html
   <div class="tab-template">GeneralSettings</div>
