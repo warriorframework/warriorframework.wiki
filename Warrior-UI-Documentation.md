@@ -270,6 +270,30 @@ This method takes an jquery dom element and adds a class that may be attributed 
 ```javascript
 katana.quickAnimation( $elem, className, duration );
 ```
+## validationAPI
+The validationAPI tool is used for validating a form.
+### katana.validationAPI.init( container )
+This method should be called to initialize the validation and returns back a bool ( true if passes false if there is an error ) if container is not passed then it will check the entire tab for validation fields.
+#### Example:
+```javascript
+if( katana.validation.init( container ) ){
+// Save file
+}
+```
+### katana.validationAPI.addFlag( $inputField, responseText )
+This function is to be called to add a validation flag.
+```javascript
+validateIP: function( $elem ){
+  if(/^(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\.(25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$/.test( $elem.val() ))
+    return true;
+  else
+    katana.validationAPI.addFlag( $elem, 'invalid-ip');
+}
+```
+### katana.validationAPI.PCV (pre-canned validations) object
+This object contains functions that are generic validation checks.
+#### katana.validationAPI.PCV.validateIP( $inputField )
+Validates input for if Valid IP address
 
 ## fileExplorerAPI
 ### init()
