@@ -1,7 +1,9 @@
 [Refrences](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#refrences)
 
 [MethodCalling/EventHandling](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#method-calling--event-handling)
-
+* [on Click](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#katana-click)
+* [on Change](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#katana-change)
+* [on Load](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#auto-init)
 [HTML Inserts](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#html-template-inserts)
 
 [Translator Tool](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#translator)
