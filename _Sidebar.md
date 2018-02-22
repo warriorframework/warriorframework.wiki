@@ -18,7 +18,7 @@
 [Tools](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#tools-reuseable-methods)
 * [Dialog Box](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#opendialog-data-title-buttons-callback-)
 * [JSON Tool](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#tojson)
-*[Toggle ](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#toggleactiveglobal)
+* [Toggle](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#toggleactiveglobal)
 * [Multi Select](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#multiselect-elem-elemtoreplace-)
 * [Quick Animation](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#quickanimation-elem-classname-duration-)
 
