@@ -25,6 +25,23 @@ katana.$view;
 ```html
 <div katana-click="katana.templateAPI.load"></div>
 ```
+### katana-rclick
+"katana-click" handles all right click events, all you need to do is provide the attribute "katana-rclick" and a method name. katana rclick calls the method and returns to the method the attached div element as the "this" argument
+#### Example:
+```html
+<div katana-rclick="katana.templateAPI.load"></div>
+```
+#### katana.rcPanel
+"the rc(right click) panel is method that with the right dom structure would allow a developer to load a list in which is tied to the right click of an element"
+##### Example:
+```html
+<div class="rc-container">
+  <div katana-rclick="katana.rcPanel"></div>
+  <ul class="rc-menu" style="display:none;">
+    <li katana-click="someFunction">Some list item</li>
+  </ul>
+</div>
+```
 ### katana-change
 "katana-change" handles all input feild change events, all you need to do is provide the attribute "katana-change" and a method name. katana change calls the method and returns to the method the attached div element as the "this" argument
 #### Example:
