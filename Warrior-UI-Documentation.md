@@ -121,7 +121,9 @@ include the code in the example to include a translator file, this file would be
       "key": "key value",
       "toolTip": "info",
       "translateTo": "label name( readablename )",
-	"required" : true
+      "required" : true,
+      "cssClass" : "someCssClassToAdd",
+      "data" : "some data to pass to the element retreviable by .data() on the element"
     },
     {
       "key": "key value",
