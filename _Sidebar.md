@@ -4,6 +4,8 @@
 * [on Click](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#katana-click)
 * [on Change](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#katana-change)
 * [on Load](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#auto-init)
+* [on Right Click](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#katana-rclick)
+* [Right Click panel](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#katanarcpanel)
 
 [HTML Inserts](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#html-template-inserts)
 
@@ -14,6 +16,11 @@
 [PopupAPI](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#popup-controls-katanapopupcontroller-object)
 
 [Tools](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#tools-reuseable-methods)
+* [Dialog Box](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#opendialog-data-title-buttons-callback-)
+* [JSON Tool](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#tojson)
+*[Toggle ](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#toggleactiveglobal)
+* [Multi Select](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#multiselect-elem-elemtoreplace-)
+* [Quick Animation](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#quickanimation-elem-classname-duration-)
 
 [ValidationAPI](https://github.com/warriorframework/warriorframework/wiki/Warrior-UI-Documentation#validationapi)
 
