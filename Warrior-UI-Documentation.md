@@ -300,7 +300,7 @@ in you're input field add a validation-check attribute and specify a function to
 This method should be called to initialize the validation and returns back a bool ( true if passes false if there is an error ) if container is not passed then it will check the entire tab for validation fields.
 #### Example:
 ```javascript
-if( katana.validation.init( container ) ){
+if( katana.validationAPI.init( container ) ){
 // Save file
 }
 ```
