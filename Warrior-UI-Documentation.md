@@ -292,9 +292,12 @@ katana.quickAnimation( $elem, className, duration );
 ## validationAPI
 The validationAPI tool is used for validating a form.
 ### Input field structure
-in you're input field add a validation-check attribute and specify a function to run during validation init() in that function return true if it passes or run katana.validationAPI.addFlag( $inputField, responseText ) if it fails.
+in you're input field add a validation-check attribute and specify a function to run during validation init() in that function return true if it passes or run katana.validationAPI.addFlag( $inputField, responseText ) if it fails. (input field must be wrapped in a div with field class)
 ```html
-<input validation-check="object.someFunctionToRun">
+<div class="field">
+  <label>Some Field</label>
+  <input validation-check="object.someFunctionToRun">
+</div>
 ```
 ### katana.validationAPI.init( container )
 This method should be called to initialize the validation and returns back a bool ( true if passes false if there is an error ) if container is not passed then it will check the entire tab for validation fields.
