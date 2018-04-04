@@ -26,7 +26,7 @@ katana.$view;
 <div katana-click="katana.templateAPI.load"></div>
 ```
 ### katana-rclick
-"katana-click" handles all right click events, all you need to do is provide the attribute "katana-rclick" and a method name. katana rclick calls the method and returns to the method the attached div element as the "this" argument
+"katana-rclick" handles all right click events, all you need to do is provide the attribute "katana-rclick" and a method name. katana rclick calls the method and returns to the method the attached div element as the "this" argument
 #### Example:
 ```html
 <div katana-rclick="katana.templateAPI.load"></div>
